@@ -2,22 +2,35 @@ package com.qqq.aiagent.app;
 
 import com.qqq.aiagent.advisor.MyLoggerAdvisor;
 import com.qqq.aiagent.chatmemory.FileBasedChatMemory;
+import jakarta.annotation.Resource;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor;
+import org.springframework.ai.chat.client.advisor.api.Advisor;
+import org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor;
 import org.springframework.ai.chat.memory.ChatMemory;
-import org.springframework.ai.chat.memory.InMemoryChatMemoryRepository;
-import org.springframework.ai.chat.memory.MessageWindowChatMemory;
 import org.springframework.ai.chat.model.ChatModel;
 import org.springframework.ai.chat.model.ChatResponse;
+import org.springframework.ai.vectorstore.VectorStore;
 import org.springframework.stereotype.Component;
 
+
+import java.util.Collections;
 import java.util.List;
+import java.util.Vector;
 
 @Component
 @Slf4j
 public class LoveApp {
     private final ChatClient chatClient;
+    @Resource
+    private Advisor loveAppRagCloudAdvisor;
+
+    @Resource(name = "loveAppVectorStore")
+    private VectorStore localVectorStore;
+
+    @Resource(name = "pgVectorVectorStore")
+    VectorStore pgVectorVectorStore;
 
     private static final String SYSTEM_PROMPT = "扮演深耕恋爱心理领域的专家。开场向用户表明身份，告知用户可倾诉恋爱难题。" +
             "围绕单身、恋爱、已婚三种状态提问：单身状态询问社交圈拓展及追求心仪对象的困扰；" +
@@ -89,5 +102,26 @@ public class LoveApp {
                 .entity(LoveReport.class);
         log.info("loveReport: {}", loveReport);
         return loveReport;
+    }
+
+    // AI恋爱知识库问答功能
+
+
+    public String doChatWithRag(String message, String chatId) {
+        ChatResponse chatResponse = chatClient.prompt()
+                .user(message)
+                .advisors(spec -> spec.param(ChatMemory.CONVERSATION_ID, chatId))
+                //应用RAG知识库问答
+                //.advisors(new QuestionAnswerAdvisor(localVectorStore))
+                //应用RAG检索增强服务（基于云知识库服务）
+                .advisors(loveAppRagCloudAdvisor)
+                //应用RAG检索增强服务（基于PgVector向量存储）
+                //.advisors(new QuestionAnswerAdvisor(pgVectorVectorStore))
+                .call()
+                .chatResponse();
+        String content = chatResponse.getResult().getOutput().getText();
+        log.info("content: {}", content);
+        return content;
+
     }
 }

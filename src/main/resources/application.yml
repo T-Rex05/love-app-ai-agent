@@ -8,10 +8,22 @@ spring:
       chat:
         options:
           model: qwen-plus
+    vectorstore:
+      pgvector:
+        index-type: HNSW
+        dimensions: 1536
+        distance-type: COSINE_DISTANCE
+        max-document-batch-size: 10000
     ollama:
       base-url: http://localhost:11434
       chat:
         model: deepseek-r1:1.5b
+  datasource:
+    url: jdbc:postgresql://rm-cn-vym4i0t4s0005nso.rwlb.rds.aliyuncs.com/ai_agent
+    username: qqq_ai_agent
+    password: Songwenqiang1
+
+
 server:
   port: 8123
   servlet:
@@ -34,6 +46,3 @@ knife4j:
   setting:
     language: zh_cn
 
-logging:
-  level:
-    org.springframework.ai: DEBUG

@@ -19,9 +19,9 @@ public class LoveAppVectorStoreConfig {
     @Resource
     private LoveAppDocumentLoader loveAppDocumentLoader;
 
-    @Resource
-    private VectorStore LoveAppVectorStore;
     /*@Resource
+    private VectorStore LoveAppVectorStore;
+    @Resource
     private MyTokenTextSplitter myTokenTextSplitter;
 
     @Resource

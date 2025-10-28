@@ -1,9 +1,11 @@
 package com.qqq.aiagent.app;
 
+
 import jakarta.annotation.Resource;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
+
 
 import java.util.UUID;
 
@@ -14,6 +16,7 @@ class LoveAppTest {
 
     @Resource
     private LoveApp loveApp;
+
     @Test
     void testLoveApp() {
     String chatId = UUID.randomUUID().toString();
@@ -38,6 +41,15 @@ class LoveAppTest {
 
         String message = "你好，我是qqq,我想让另一半（swq）更爱我,但是我不知道该怎么做";
         LoveApp.LoveReport answer = loveApp.doChatWithReport(message, chatId);
+        Assertions.assertNotNull(answer);
+    }
+
+    @Test
+    void doChatWithRag() {
+
+        String chatId = UUID.randomUUID().toString();
+        String message = "我已经结婚了，但是婚后关系不太亲密，怎么办？";
+        String answer = loveApp.doChatWithRag(message, chatId);
         Assertions.assertNotNull(answer);
     }
 }

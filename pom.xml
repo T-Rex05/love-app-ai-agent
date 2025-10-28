@@ -72,7 +72,9 @@
             <groupId>org.springframework.ai</groupId>
             <artifactId>spring-ai-markdown-document-reader</artifactId>
         </dependency>
-        <!-- 手动整合 PGVector 向量存储 -->
+        <!-- 手动整合 PGVector 向量存储  因为自动整合VectorStore 依赖 EmbeddingModel 对象，
+        咱们之前的学习中同时引入了 Ollama 和 阿里云 Dashscope 的依赖，
+        有两个 EmbeddingModel 的 Bean，Spring 不知道注入哪个-->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-jdbc</artifactId>
@@ -87,11 +89,12 @@
             <artifactId>spring-ai-pgvector-store</artifactId>
         </dependency>
         <!-- 自动整合 PGVector 向量存储 -->
-        <!--        <dependency>-->
-        <!--            <groupId>org.springframework.ai</groupId>-->
-        <!--            <artifactId>spring-ai-starter-vector-store-pgvector</artifactId>-->
-        <!--            <version>1.0.0-M7</version>-->
-        <!--        </dependency>-->
+        <!-- https://mvnrepository.com/artifact/org.springframework.ai/spring-ai-pgvector-store -->
+        <!--<dependency>
+            <groupId>org.springframework.ai</groupId>
+            <artifactId>spring-ai-pgvector-store</artifactId>
+            <version>1.0.0-M7</version>
+        </dependency>-->
         <!-- Spring AI MCP Client -->
         <dependency>
             <groupId>org.springframework.ai</groupId>

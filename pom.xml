@@ -8,7 +8,7 @@
         <version>3.4.4</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.yupi</groupId>
+    <groupId>com.qqq</groupId>
     <artifactId>swq-ai-agent</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>swq-ai-agent</name>

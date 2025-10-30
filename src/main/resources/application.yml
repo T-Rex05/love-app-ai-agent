@@ -7,11 +7,15 @@ spring:
       api-key: sk-0893373c23c140f4a125cf9be27723e5
       chat:
         options:
-          model: qwen-max
+          model: qwen3-max
     mcp:
       client:
-        stdio:
-          servers-configuration: classpath:mcp-servers.json
+        sse:
+          connections:
+            server1:
+              url: http://localhost:8127
+        #stdio:
+      #servers-configuration: classpath:mcp-servers.json
 
     vectorstore:
       pgvector:

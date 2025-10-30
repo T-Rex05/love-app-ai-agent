@@ -7,7 +7,12 @@ spring:
       api-key: sk-0893373c23c140f4a125cf9be27723e5
       chat:
         options:
-          model: qwen-plus
+          model: qwen-max
+    mcp:
+      client:
+        stdio:
+          servers-configuration: classpath:mcp-servers.json
+
     vectorstore:
       pgvector:
         index-type: HNSW
@@ -15,9 +20,11 @@ spring:
         distance-type: COSINE_DISTANCE
         max-document-batch-size: 10000
     ollama:
+      enabled: false
       base-url: http://localhost:11434
       chat:
         model: deepseek-r1:1.5b
+
   datasource:
     url: jdbc:postgresql://rm-cn-vym4i0t4s0005nso.rwlb.rds.aliyuncs.com/ai_agent
     username: qqq_ai_agent

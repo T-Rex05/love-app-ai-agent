@@ -45,9 +45,9 @@ public class ToolCallAgent extends ReActAgent {
         super();
         this.availableTools = availableTools;
         this.toolCallingManager = ToolCallingManager.builder().build();
-        // 禁用 Spring AI 内置的工具调用机制，自己维护选项和消息上下文  true是禁止spring ai
+        // 禁用 Spring AI 内置的工具调用机制，自己维护选项和消息上下文  false是禁止spring ai
         this.chatOptions = DashScopeChatOptions.builder()
-                .withInternalToolExecutionEnabled(true)
+                .withInternalToolExecutionEnabled(false)
                 .build();
     }
 
@@ -69,7 +69,8 @@ public class ToolCallAgent extends ReActAgent {
         try {
             ChatResponse chatResponse = getChatClient().prompt(prompt)
                     .system(getSystemPrompt())
-                    .tools(availableTools)
+                    .toolCallbacks(availableTools)  //Spring AI 要求工具回调需用.toolCallbacks()方法，
+                                                    // 同时要确保工具类的@Tool注解格式正确。用tools不行
                     .call()
                     .chatResponse();
             // 记录响应，用于等下 Act

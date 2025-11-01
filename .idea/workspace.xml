@@ -5,10 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9bd8c937-5ef2-45ca-ab09-900620e9ebd4" name="Changes" comment="参考OpenManus实现的agent">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/config/CorsConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/controller/AiController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/agent/Manus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/agent/Manus.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/agent/ToolCallAgent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/agent/ToolCallAgent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/qqq/aiagent/agent/ManusTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qqq/aiagent/agent/ManusTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/image-search-mcp/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/image-search-mcp/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/app/LoveApp.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/app/LoveApp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,13 +28,13 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
-  <component name="KubernetesApiProvider"><![CDATA[{
-  "isMigrated": true
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7
-}]]></component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
   <component name="ProjectId" id="34mYGF457D1PEm7C7aU0Tp9FXP8" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -55,7 +57,7 @@
     "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
     "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "D:/JavaCode/SpringAi/qqq-ai-agent/src/main/java/com/qqq/aiagent/agent/model",
+    "last_opened_file_path": "D:/JavaCode/SpringAi/qqq-ai-agent/src/main/java/com/qqq/aiagent",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -70,6 +72,7 @@
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\JavaCode\SpringAi\qqq-ai-agent\src\main\java\com\qqq\aiagent" />
       <recent name="D:\JavaCode\SpringAi\qqq-ai-agent\src\main\java\com\qqq\aiagent\agent\model" />
     </key>
     <key name="CreateTestDialog.Recents.Supers">
@@ -78,8 +81,11 @@
     <key name="CreateTestDialog.RecentsKey">
       <recent name="com.qqq.aiagent.agent" />
     </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.qqq.aiagent.controller" />
+    </key>
   </component>
-  <component name="RunManager" selected="JUnit.ManusTest.run">
+  <component name="RunManager" selected="Spring Boot.QQQAIAgentApplication">
     <configuration name="LoveAppTest.doChatWithMcp" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="qqq-ai-agent" />
       <extension name="coverage">
@@ -141,7 +147,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1761820116793</updated>
-      <workItem from="1761820117920" duration="17008000" />
+      <workItem from="1761820117920" duration="17445000" />
+      <workItem from="1761969725318" duration="2873000" />
     </task>
     <task id="LOCAL-00001" summary="图片搜索mcp">
       <option name="closed" value="true" />
@@ -159,7 +166,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761837545339</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="参考OpenManus实现的agent">
+      <option name="closed" value="true" />
+      <created>1761884627604</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1761884627604</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -180,33 +195,8 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/java/com/qqq/aiagent/agent/ToolCallAgent.java</url>
-          <line>79</line>
-          <option name="timeStamp" value="10" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/com/qqq/aiagent/agent/ToolCallAgent.java</url>
-          <line>81</line>
-          <option name="timeStamp" value="11" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/com/qqq/aiagent/agent/ToolCallAgent.java</url>
-          <line>83</line>
-          <option name="timeStamp" value="12" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/com/qqq/aiagent/agent/ToolCallAgent.java</url>
-          <line>76</line>
-          <option name="timeStamp" value="13" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/com/qqq/aiagent/agent/ToolCallAgent.java</url>
           <line>120</line>
           <option name="timeStamp" value="14" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/com/qqq/aiagent/agent/ToolCallAgent.java</url>
-          <line>118</line>
-          <option name="timeStamp" value="15" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

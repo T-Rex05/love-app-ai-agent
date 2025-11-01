@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9bd8c937-5ef2-45ca-ab09-900620e9ebd4" name="Changes" comment="参考OpenManus实现的agent">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/config/CorsConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/controller/AiController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/image-search-mcp/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/image-search-mcp/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/app/LoveApp.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/qqq/aiagent/app/LoveApp.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
-    </list>
+    <list default="true" id="9bd8c937-5ef2-45ca-ab09-900620e9ebd4" name="Changes" comment="参考OpenManus实现的agent,测试所有后端接口" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -148,7 +141,7 @@
       <option name="presentableId" value="Default" />
       <updated>1761820116793</updated>
       <workItem from="1761820117920" duration="17445000" />
-      <workItem from="1761969725318" duration="2873000" />
+      <workItem from="1761969725318" duration="3277000" />
     </task>
     <task id="LOCAL-00001" summary="图片搜索mcp">
       <option name="closed" value="true" />
@@ -174,7 +167,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761884627604</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="参考OpenManus实现的agent,测试所有后端接口">
+      <option name="closed" value="true" />
+      <created>1761972953633</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1761972953633</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -183,7 +184,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="图片搜索mcp" />
     <MESSAGE value="参考OpenManus实现的agent" />
-    <option name="LAST_COMMIT_MESSAGE" value="参考OpenManus实现的agent" />
+    <MESSAGE value="参考OpenManus实现的agent,测试所有后端接口" />
+    <option name="LAST_COMMIT_MESSAGE" value="参考OpenManus实现的agent,测试所有后端接口" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

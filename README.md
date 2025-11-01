@@ -6,7 +6,7 @@ AI 恋爱大师应用可以依赖 AI 大模型解决用户的情感问题，支�
 
 #### 技术栈
 - Java 21 + Spring Boot 3 框架
-- ⭐️ Spring AI + LangChain4j
+- ⭐️ Spring AI 
 - ⭐️ RAG 知识库
 - ⭐️ PGvector 向量数据库
 - ⭐ Tool Calling 工具调用
